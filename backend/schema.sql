@@ -29,3 +29,5 @@ SELECT t.* FROM (
   SELECT 'Rocky', 'María Gómez', 'Desparasitación', CURDATE(), '12:00', 'solicitada'
 ) AS t
 WHERE NOT EXISTS (SELECT 1 FROM citas);
+
+SELECT * FROM citas;
